@@ -1,3 +1,4 @@
 Miniconda3-latest-Linux-x86_64.sh filter=lfs diff=lfs merge=lfs -text
+*.your-large-file-extension filter=lfs diff=lfs merge=lfs -text
 *.sh filter=lfs diff=lfs merge=lfs -text
 *.your-other-large-extension filter=lfs diff=lfs merge=lfs -text
